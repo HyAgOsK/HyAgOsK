@@ -2,7 +2,7 @@
 
 <h3 align="center">
 Data Scientist | AI & Machine Learning Researcher Engineering | Computer Vision | EdgeML 
-h3>
+  <h3>
 
 <p align="center">
   Currently working at <strong>Harpia</strong> • MSc in Telecommunications at <strong>INATEL</strong> • Building intelligent systems for real-world applications
