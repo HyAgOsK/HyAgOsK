@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Hyago Vieira 🤓 </h1>
 
 <h3 align="center">
-Data Scientist | AI Researcher | Computer Vision | Edge AI | IoT
-</h3>
+Data Scientist | AI & Machine Learning Researcher Engineering | Computer Vision | EdgeML 
+h3>
 
 <p align="center">
   Currently working at <strong>Harpia</strong> • MSc in Telecommunications at <strong>INATEL</strong> • Building intelligent systems for real-world applications
