@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Hyago Vieira 👋</h1>
+<h1 align="center">Hi, I'm Hyago Vieira 🤓 </h1>
 
 <h3 align="center">
 Data Scientist | AI Researcher | Computer Vision | Edge AI | IoT
