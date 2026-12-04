@@ -146,37 +146,6 @@ Explore my academic profiles: [Google Scholar](https://scholar.google.com.br/cit
   <img src="https://img.shields.io/badge/HDL-SystemVerilog-BB9AF7?style=for-the-badge" alt="SystemVerilog" />
 </p>
 
-## 📊 GitHub Activity & Analytics
-
-<p align="center">
-  <a href="https://github.com/HyAgOsK?tab=repositories">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=HyAgOsK&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;custom_title=GitHub%20Overview" alt="GitHub overview: commits, stars, pull requests and issues" />
-  </a>
-  <a href="https://github.com/HyAgOsK?tab=repositories">
-    <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HyAgOsK&amp;layout=donut&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true&amp;custom_title=Repository%20Languages" alt="Most used languages in public repositories" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HyAgOsK">
-    <img width="98%" src="https://streak-stats.demolab.com/?user=HyAgOsK&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak, longest streak and total contributions" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HyAgOsK">
-    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=HyAgOsK&amp;bg_color=1a1b27&amp;color=c0caf5&amp;line=7aa2f7&amp;point=bb9af7&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity%20%7C%20Last%2031%20Days" alt="GitHub contribution activity over the last 31 days" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Repository language statistics reflect publicly available source code, not professional proficiency. Contribution cards reflect activity available to the respective services; private and enterprise work may not be represented.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HyAgOsK?tab=repositories">Explore repositories</a> · <a href="https://github.com/HyAgOsK">View GitHub profile</a>
-</p>
-
 ---
 
 <p align="center">
