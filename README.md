@@ -124,14 +124,6 @@ Explore my academic profiles: [Google Scholar](https://scholar.google.com.br/cit
 ## Languages
 
 Portuguese (Native) · English (Intermediate/Advanced technical proficiency) · Spanish (Basic technical proficiency)
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HyAgOsK&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyAgOsK&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top repository languages" />
-</p>
-
 ---
 
 <p align="center">
