@@ -1,223 +1,141 @@
-<h1 align="center">Hi, I'm Hyago Vieira 🤓 </h1>
+<h1 align="center">Hi, I'm Hyago Vieira 💻👨‍🔬 </h1>
 
-<h3 align="center">
-Data Scientist | AI & Machine Learning Researcher Engineering | Computer Vision | EdgeML 
-  <h3>
+<h3 align="center">Data Scientist | Machine Learning Engineer | AI Researcher</h3>
 
 <p align="center">
-  Currently working at <strong>Harpia</strong> • MSc in Telecommunications at <strong>INATEL</strong> • Building intelligent systems for real-world applications
+  Computer Vision • Medical AI • Generative AI • Edge AI & FPGA
 </p>
 
 <p align="center">
-  <a href="mailto:hyago.silva@mtel.inatel.br">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/hyagovieira/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Hyago%20Vieira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/HyAgOsK" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-HyAgOsK-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  M.Sc. in Telecommunications | Biomedical Engineer | Data Scientist at HarpiAI
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hyagovieira/"><img src="https://img.shields.io/badge/LinkedIn-Hyago%20Vieira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://scholar.google.com.br/citations?user=v-rAI_QAAAAJ&amp;hl=pt-BR"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0006-8472-3047"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://lattes.cnpq.br/5278881297168482"><img src="https://img.shields.io/badge/Lattes-CNPq-254E70?style=for-the-badge" alt="Lattes" /></a>
+  <a href="mailto:hyago.silva@mtel.inatel.br"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
 ## About Me
 
-I am currently working at **Harpia** while pursuing my **MSc in Telecommunications at the National Institute of Telecommunications (INATEL)**.
+I am a **Biomedical Engineer and M.Sc. in Telecommunications** from the National Institute of Telecommunications (INATEL), Brazil. I currently work as a **Data Scientist at HarpiAI**, focusing on medical imaging, computer vision, and AI-assisted clinical decision support.
 
-My background combines **research, development, and applied innovation** in areas such as **Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Edge Computing, IoT, and Data Science**. I work on intelligent systems designed for practical and scalable applications across sectors including **healthcare, telecommunications, smart cities, maritime surveillance, embedded AI, and industrial monitoring**.
+My work bridges applied research and machine learning engineering, from dataset development and model evaluation to efficient inference and deployment. I have authored and co-authored scientific publications in computer vision, EdgeML, federated learning, intelligent mobility, digital pathology, and embedded accessibility systems.
 
-I enjoy building solutions that connect **research and real-world impact**, especially when involving **edge devices, real-time inference, computer vision pipelines, and data-driven decision systems**.
+I am also enrolled in the **CIDIGITAL Training Program (MCTI / INATEL)**, developing expertise in FPGA-based AI acceleration, NPU and DPU architectures, HDL, and embedded Linux.
 
----
+My research interests include multimodal AI, vision-language models (VLMs), generative models, reliable medical AI, and hardware-software co-design for resource-constrained systems.
 
 ## Current Focus
 
-- Applied AI and data-driven solutions at **Harpia**;
-- Finishing my **master’s research** at INATEL;
-- Expanding projects in **Computer Vision, Edge AI, IoT, and Data Science**;
-- Building scalable intelligent systems for real-world environments;
-- Advancing toward the next stage of my academic journey with a **PhD**;
+- **Medical AI:** head CT, DICOM workflows, hemorrhage and fracture analysis, image annotations, dataset quality, and computer vision models.
+- **Machine Learning Engineering:** data pipelines, model training and evaluation, inference optimization, and reproducible experimentation.
+- **Generative & Multimodal AI:** GANs, synthetic medical images, LLMs, VLMs, RAG, embeddings, and multimodal reasoning.
+- **Edge AI & Embedded Systems:** low-latency inference, model compression, quantization, and FPGA-based AI acceleration.
+- **Research & Development:** bridging academic research with practical, scalable, and reliable AI applications.
 
----
+## Professional Experience
 
-## Research Interests
+| Organization | Role | Period |
+| --- | --- | --- |
+| **HarpiAI** | Data Scientist · Medical Imaging & Computer Vision | Oct 2025 – Present |
+| **INATEL** | Machine Learning Researcher & Developer · Computer Vision, Edge AI & Generative AI | Aug 2023 – Apr 2026 |
+| VSTelecom | Software & IoT Developer Intern | Jan 2023 – Jul 2023 |
+| Nokia | Telecommunications Documentation & Quality Intern | Oct 2022 – Jan 2023 |
+| Huawei | Telecommunications Quality Analysis Intern | Jan 2022 – Oct 2022 |
+| HAMC Hospital | Biomedical Engineering Volunteer Intern | Oct 2021 – Nov 2021 |
+| INATEL | Academic Tutor · Physics, Electronics & Digital Signal Processing | Aug 2020 – Aug 2023 |
 
-- Edge AI and TinyML;
-- Computer Vision for real-time systems;
-- Machine Learning and Deep Learning;
-- Smart Cities and intelligent mobility;
-- Medical imaging and healthcare AI;
-- Embedded systems and IoT;
-- Data Science and analytics;
-- Cloud and edge deployment pipelines;
-- AI for monitoring, tracking, and decision support;
+## Research & Scientific Publications
 
----
+Selected peer-reviewed journal and conference publications. My academic work is published under the name **Hyago Vieira Lemes Barbosa Silva**.
 
-## Experience Snapshot
+### Journal Articles · 2026
 
-### Harpia
-Currently contributing to projects involving intelligent systems, AI, and data-oriented solutions.
+| Publication | Journal | DOI |
+| --- | --- | --- |
+| EyesOn: A Region-Based Eye-Gaze Interaction Framework for Embedded Accessibility Systems | IEEE Embedded Systems Letters | [DOI](https://doi.org/10.1109/LES.2026.3721290) |
+| Pathology-informed Generative Adversarial Network Augmentation Improves Classification of Peripheral Nerve Sheath Tumors by Modeling Morphological Variability: A Pilot Investigation | Head and Neck Pathology (Springer) | [DOI](https://doi.org/10.1007/s12105-026-01939-7) |
+| Embedded Real-Time Multi-Risk Detection: An EdgeML-Powered System for Driver Monitoring | IEEE Embedded Systems Letters | [DOI](https://doi.org/10.1109/LES.2026.3662330) |
+| EdgeML-Driven Real-Time Vehicle Tracking and Traffic Control for Traffic Management in Smart Cities | Applied Sciences (MDPI) | [DOI](https://doi.org/10.3390/app16052216) |
 
-### INATEL — Researcher, Developer, and MSc Student
-Working on research and development projects involving:
-- Edge AI and low-power inference optimization;
-- Smart city systems;
-- Vehicle tracking and monitoring;
-- License plate recognition;
-- Speed and distance estimation;
-- Driver monitoring and multi-risk detection;
-- Medical imaging and AI-assisted analysis;
-- Reinforcement learning and intelligent control systems;
+*Equal contribution (shared first authorship) on the pathology-informed GAN augmentation study, as indicated by the publisher.*
 
-### Previous Industry Experience
-- **HapiAI** — Data Scientist focused on medical imaging and DICOM workflows;
-- **VSTelecom** — Software & IoT development with React, PHP, and Laravel;
-- **NOKIA** — Documentation management and telecom systems quality analysis;
-- **HUAWEI** — Telecom systems quality analysis for FTTH/FTTX environments;
-- **HAMC Hospital** — Technical maintenance, documentation, and process support;
-- **INATEL** — Academic Tutor in Quantum Physics, Analog Electronics, and Digital Signal Processing;
+### Conference Papers · 2024
 
----
+| Publication | Conference | DOI |
+| --- | --- | --- |
+| Defect Detection in Printed Circuit Boards Based on EdgeML and Computer Vision | ICICyTA | [DOI](https://doi.org/10.1109/ICICYTA64807.2024.10913437) |
+| Performance Evaluation of Edge Computing Object Detection Models for Maritime Surveillance on a Raspberry Pi | IEEE LATINCOM | [DOI](https://doi.org/10.1109/LATINCOM62985.2024.10770682) |
+| A Federated Learning-based Solution for Pneumonia Diagnosis in Remote and Low-Income Areas | SBrT | [DOI](https://doi.org/10.14209/sbrt.2024.1571029774) |
 
-## Technical Skills
+Explore my academic profiles: [Google Scholar](https://scholar.google.com.br/citations?user=v-rAI_QAAAAJ&hl=pt-BR) · [ORCID](https://orcid.org/0009-0006-8472-3047) · [Lattes CV](https://lattes.cnpq.br/5278881297168482).
 
-### Programming Languages
-- Python;
-- C++;
-- JavaScript;
-- PHP;
-- SQL;
+## Selected Public Projects
 
-### AI / Data Science / Computer Vision
-- Machine Learning;
-- Deep Learning;
-- Computer Vision;
-- PyTorch;
-- TensorFlow;
-- Keras;
-- Scikit-learn;
-- OpenCV;
-- Pandas;
-- Data Analysis;
-- Statistical Modeling;
+| Repository | Focus |
+| --- | --- |
+| [Aprendizado-federado-IoT-Pneumonia](https://github.com/HyAgOsK/Aprendizado-federado-IoT-Pneumonia) | Federated learning, IoT and pneumonia diagnosis |
+| [DetecShipsAtechMultpleModels](https://github.com/HyAgOsK/DetecShipsAtechMultpleModels) | Maritime object detection and edge model benchmarking |
+| [Eyetracking_model_ResNet50_andothers](https://github.com/HyAgOsK/Eyetracking_model_ResNet50_andothers) | Eye-tracking model experiments |
+| [Deteccao-de-Objetos](https://github.com/HyAgOsK/Deteccao-de-Objetos) | Object detection with YOLO, Darknet, OpenCV and Python |
 
-### Software / Development
-- ReactJS;
-- Flutter;
-- MySQL;
-- APIs and system integration;
-- Full Stack Web Development;
-- Automation and RPAs;
-- Git and GitHub;
+## Technical Stack
 
-### Cloud / DevOps / Infrastructure
-- Docker;
-- AWS;
-- Google Cloud;
-- Microsoft Azure;
-- Edge Computing;
-- Cloud-based AI pipelines;
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/FPGA-Verilog%20%7C%20SystemVerilog-525252?style=flat-square" alt="FPGA" />
+</p>
 
-### Additional Topics
-- IoT;
-- EdgeML;
-- RAG and LLM-based systems;
-- OpenAI and GenAI workflows;
-- Cybersecurity fundamentals;
-- DevOps;
-- Embedded intelligence;
+| Domain | Technologies & Methods |
+| --- | --- |
+| Programming | Python, C++, SQL, Java, Kotlin, JavaScript, PHP |
+| Data Science | NumPy, pandas, scikit-learn, statistical analysis, experimental evaluation |
+| Deep Learning | PyTorch, TensorFlow, Keras, CNNs, supervised and unsupervised learning |
+| Computer Vision | OpenCV, YOLO, object detection, segmentation, classification, OCR, tracking |
+| Medical Imaging | DICOM, CT, dataset curation, annotation quality, digital pathology |
+| Generative & Multimodal AI | GANs, Pix2Pix, PathologyGAN, LLMs, VLMs, RAG, LangChain, OpenAI, Gemini, n8n |
+| Edge AI | EdgeML, TinyML, model quantization, compression, optimized inference, Raspberry Pi |
+| Embedded & FPGA | Verilog, SystemVerilog, Vivado, Cadence Genus, NPU/DPU architectures, embedded Linux |
+| Cloud & Engineering | AWS, Azure, GCP, Docker, Git, GitHub, APIs |
+| Databases & Automation | SQL/NoSQL, MongoDB, Power BI, Selenium, RPA |
+| Software & IoT | React, Laravel, IoT, 5G applications, system integration |
+| Cybersecurity | Network security, CyberOps and secure AI development interests |
 
----
+## Education & Professional Development
 
-## Selected Research & Publications
-
-Here are some of the topics I have worked on in my academic and applied research journey:
-
-- **Performance Evaluation of Edge Computing Object Detection Models for Maritime Surveillance on a Raspberry Pi**  
-  *IEEE LATINCOM 2024*;
-
-- **A Federated Learning-based Solution for Pneumonia Diagnosis in Remote and Low-Income Areas**  
-  *SBrT 2024*;
-
-- **Defect Detection in Printed Circuit Boards Based on EdgeML and Computer Vision**  
-  *ICICyTA 2024*;
-
-- **EdgeML-Driven Real-Time Vehicle Tracking and Traffic Control for Traffic Management in Smart Cities**  
-  *Applied Sciences (MDPI)*;
-
-- **Embedded Real-Time Multi-Risk Detection: An EdgeML-Powered System for Driver Monitoring**  
-  *IEEE Embedded Systems Letters*;
-
----
-
-## Areas Where I Build Solutions
-
-- Smart Cities;
-- Maritime monitoring and vessel tracking;
-- Healthcare and medical imaging;
-- Driver monitoring systems;
-- Traffic monitoring and urban analytics;
-- Embedded computer vision;
-- Industrial inspection;
-- AI-assisted intelligent monitoring;
-- Data-driven dashboards and analytics systems;
-
----
-
-## Academic Background
-
-- **MSc in Telecommunications** — INATEL;
-- **Bachelor’s Degree in Biomedical Engineering** — INATEL;
-
----
-
-## Certifications & Complementary Training
-
-- Microsoft Certified: Azure AI Fundamentals;
-- Power BI & Data Analytics;
-- Object Detection with YOLO, Darknet, OpenCV, and Python;
-- Big Data & Analytics;
-- Artificial and Computational Intelligence;
-- Linux Fundamentals;
-- CyberOps Associate;
-- Network Security;
-- CCNA: Introduction to Networks;
-- Cybersecurity in 5G Networks;
-- 5G Core Training;
-- Lean Six Sigma Yellow Belt;
-
----
+- **M.Sc. in Telecommunications** · INATEL · Aug 2023 – Apr 2026 (Completed)
+- **B.Eng. in Biomedical Engineering** · INATEL (Completed)
+- **CIDIGITAL FPGA Training Program** · MCTI / INATEL (Ongoing)
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)**
+- Additional training: Big Data & Analytics, Computer Vision, Artificial Intelligence, CyberOps, Network Security, 5G and Linux.
 
 ## Languages
 
-- Portuguese — Native;
-- English — Intermediate / Advanced;
-- Spanish — Intermediate;
+Portuguese (Native) · English (Intermediate/Advanced technical proficiency) · Spanish (Basic technical proficiency)
 
----
-
-## GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HyAgOsK&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyAgOsK&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HyAgOsK&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyAgOsK&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top repository languages" />
 </p>
 
 ---
 
-## Let's Connect
-
-<p>
-  <a href="mailto:hyago.silva@mtel.inatel.br">📧 Email</a><br>
-  <a href="https://www.linkedin.com/in/hyagovieira/">💼 LinkedIn</a><br>
-  <a href="https://github.com/HyAgOsK">💻 GitHub</a>
+<p align="center">
+  Open to research collaborations and technical discussions in applied AI, medical imaging, computer vision, generative AI, and embedded intelligent systems.
 </p>
 
----
-
-## Final Note
-
-I am passionate about transforming research into practical solutions. My goal is to contribute to projects that combine **AI, intelligent systems, embedded computing, and real-world impact**, always seeking innovation, efficiency, and scalability.
+<p align="center"><strong>From research to real-world intelligent systems.</strong></p>
